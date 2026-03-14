@@ -1,7 +1,6 @@
-## Hi, I'm Matias Delgado👋
-
-I'm a 24-year-old young man who wants to learn more every day by practicing, finding bugs, and fixing them.
-I'm currently working in the front-end sector.
+## HOLA, Software Engineer 👋
+## Un poco de mi
+soy un desarrollador experimentado con experiencias reales en arquitecturas escalables. Transformando lógicas complejas y simples en interfaces minimalistas usando React, vue y React Native.
 
 ## Technologies 💻
 ![Banner-simple](technologies-banner.png)
